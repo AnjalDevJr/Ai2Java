@@ -9,5 +9,14 @@ public class MathOperation
         int grade = sc.nextInt();
         
         System.out.println(grade >= 40 ? "Pass" : "Fail");
+        
+        System.out.println("Enter a number: ");
+        int second = sc.nextInt();
+        int minutes = second/60;
+        int hours = minutes/60;
+        int day = hours/24;
+        System.out.println("minutes: " + minutes + 
+                   "\nhours: " + hours + 
+                   "\ndays: " + day);
     }
 }
